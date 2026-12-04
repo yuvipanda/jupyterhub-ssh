@@ -1,3 +1,7 @@
+# Deprecated
+
+Use [jupyter-sshd-proxy](https://github.com/yuvipanda/jupyter-sshd-proxy) instead! It's better in every single way possible, and the approach `jupyterhub-ssh` takes is doomed from the start. DOOOOOMED.
+
 # JupyterHub SSH and SFTP
 
 [![Documentation build status](https://img.shields.io/readthedocs/jupyterhub-ssh?logo=read-the-docs)](https://jupyterhub-ssh.readthedocs.io/en/latest/)
